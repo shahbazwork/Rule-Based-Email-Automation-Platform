@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+python-docx
+jinja2
+python-dotenv
