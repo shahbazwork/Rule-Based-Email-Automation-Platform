@@ -31,21 +31,6 @@ A powerful and flexible **Rule-Based Email Automation Platform** built to automa
 
 ---
 
-## 📁 Project Structure
-
-```bash
-project-root/
-│
-├── .venv/
-├── image.png
-├── app.py
-├── requirements.txt
-├── README.md
-├── rules/
-├── templates/
-└── logs/
-```
-
 ---
 
 ## ⚡ Installation
